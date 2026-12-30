@@ -83,7 +83,7 @@
       <main>
         <p class="eyebrow">GoateyDev services</p>
         <h1>Privacy Policy</h1>
-        <p class="updated">Effective date: November 17, 2026</p>
+        <p class="updated">Effective date: December 30, 2026</p>
         <p>GoateyDev operates this website, its shared account services, and the products described here. This policy explains how GoateyDev handles information across those services. Products process different information depending on their features. The Reminders section below describes the current app. We will update this policy as products or data practices change.</p>
 
         <h2>Website information</h2>
@@ -98,10 +98,12 @@
 
         <h2 id="reminders">Reminders</h2>
         <p>Reminders stores reminder and label data on your device. In versions where cloud connectivity is enabled, connecting your GoateyDev account sends reminder names, notes, schedules, repeat settings, delivery and dismissal state, labels, label assignments, and synchronization timestamps to our backend for backup and restore. Local reminders remain available on your device whether or not you connect. Android or your device provider may separately back up local app data according to your device settings.</p>
+        <p>When you create a location reminder, the app uses your device's location to check whether you leave and later enter the selected place's 100-meter area. Location checks and geofence triggers happen on your device; the app does not send your live device location to GoateyDev's backend. Location access is required for this feature, including while the app is in the background.</p>
+        <p>A location reminder stores the place name and coordinates you selected, and may also store its Google Maps URL so you can reopen that place in the map picker. In versions with cloud sync enabled, these reminder details are sent to our backend with the rest of the reminder data. Places saved for reuse in the picker remain only on your device and are not synced.</p>
         <p>If you share a label, GoateyDev processes invitee email addresses and membership status to manage invitations and access. We use the invitee's email address to associate the invitation with their GoateyDev account when they connect using that email address. People invited to a label may see its name and associated reminder information before accepting, so they can decide whether to join. Once accepted, members can access reminders associated with that shared label and make changes allowed by the app. Their changes sync to other members. Removing a member ends their access through the service; information already synced to a device may remain there until that device syncs again.</p>
 
         <h2>Google data</h2>
-        <p>Google sign-in is used for identity verification and basic account profile information only. Reminders does not request access to Google Drive, Gmail, contacts, or other Google services. Google handles its sign-in interface and information under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+        <p>Google sign-in is used for identity verification and basic account profile information only. For location selection, Reminders displays Google Maps in an in-app web view. Google may process information associated with that Maps service under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. Reminders does not request access to Google Drive, Gmail, contacts, or other Google account data.</p>
 
         <h2>Service providers and hosting</h2>
         <p>The website is hosted by GitHub Pages. GoateyDev's identity and Reminders backend currently use Google Cloud services. Account and cloud reminder data is stored in a Cloud SQL database in the United States (us-central1). These providers process information to host the website and operate account, backup, and restore features. We may disclose information if required by law or when reasonably necessary to protect the service and its users.</p>
